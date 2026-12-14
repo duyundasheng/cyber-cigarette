@@ -1,0 +1,8 @@
+# 本项目仅依赖 Python 标准库（tkinter），无任何第三方依赖，无需安装。
+#
+# 如果你使用的是精简版 Python 或 Linux 发行版缺失 tkinter，请安装系统包：
+#   Ubuntu/Debian : sudo apt install python3-tk
+#   Fedora        : sudo dnf install python3-tkinter
+#   macOS(Homebrew): brew install python-tk
+#
+# （本文件保留为空是刻意的：`pip install -r requirements.txt` 将直接成功。）
